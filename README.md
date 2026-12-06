@@ -19,6 +19,7 @@ To perform data preprocessing on a dataset using Python and Scikit-learn by hand
 12.	Apply StandardScaler for feature scaling. 
 13.	Display the preprocessed training and testing datasets. 
 ### Program
+~~~
 # Step 1: Import libraries and load dataset
 
 from google.colab import drive
@@ -116,18 +117,15 @@ x_test = sc_x.transform(x_test)
 
 print(x_train)
 print(x_test)
-
-
-#   OUTPUT
-<img width="357" height="246" alt="image" src="https://github.com/user-attachments/assets/dccfd283-a353-4876-9b38-4e688fea0eba" />
-<img width="422" height="327" alt="image" src="https://github.com/user-attachments/assets/9080d3d8-a18f-4e84-b9d5-8906c5bd68ac" />
-
-<img width="280" height="522" alt="image" src="https://github.com/user-attachments/assets/cb213e1a-11ec-4c77-acfa-0452c8c857b0" />
-<img width="412" height="251" alt="image" src="https://github.com/user-attachments/assets/7737e12e-bf75-418d-9cc5-49ec045e2ba7" />
-<img width="281" height="311" alt="image" src="https://github.com/user-attachments/assets/7a7dc868-abaa-4ea3-8df2-8637024c83c5" />
-<img width="310" height="422" alt="image" src="https://github.com/user-attachments/assets/3861b32b-d385-41b5-aeb5-ec8a5f80bcdd" />
-
-<img width="440" height="291" alt="image" src="https://github.com/user-attachments/assets/c56d9cf9-14b7-49f5-97bd-ee0449c7bacc" />
+~~~
+## output
+<img width="357" height="246" alt="image" src="https://github.com/user-attachments/assets/19642899-d4f5-4390-a634-4e30a2b679b0" />
+<img width="422" height="327" alt="image" src="https://github.com/user-attachments/assets/34e6e825-b146-480a-88a9-cd5b6aa399c3" />
+<img width="280" height="522" alt="image" src="https://github.com/user-attachments/assets/f529cc83-0530-4948-ac62-593915320882" />
+<img width="412" height="251" alt="image" src="https://github.com/user-attachments/assets/44a7d7e0-ff56-4697-9a33-bfe835981b57" />
+<img width="281" height="311" alt="image" src="https://github.com/user-attachments/assets/3e1440ab-13a1-40ff-9603-1bb02765e197" />
+<img width="310" height="422" alt="image" src="https://github.com/user-attachments/assets/8ed9a7f1-de0b-4b43-a134-d447705c6609" />
+<img width="440" height="291" alt="image" src="https://github.com/user-attachments/assets/968460dc-e5c4-48cd-9592-4dfbf311509b" />
 
 ## Conclusion
 Thus, the given dataset was successfully preprocessed by handling missing values, encoding categorical variables, splitting the data into training and testing sets, and performing feature scaling.
